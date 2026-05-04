@@ -1,4 +1,11 @@
 
-.class {
-    background-color: #3c3c3c;
+.card {
+    color: #3c3c3c;
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    color: #000080;
+    font-weight: bold;
+    text-decoration: underline;
 }
